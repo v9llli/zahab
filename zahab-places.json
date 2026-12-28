@@ -1,0 +1,761 @@
+{
+  "collected": "2026-12-29",
+  "sources": {
+    "visitsaudi-2026": "https://www.visitsaudi.com/ar/destinations/aseer و /ar/seasons/aseer-season",
+    "guide-2023": "دليل عسير لصيف 2023",
+    "google-maps": "بحث خرائط Google بتاريخ 2026-12-29",
+    "user": "أضافها صاحب المشروع ولم تُطابق في الخرائط"
+  },
+  "places": [
+    {
+      "id": 1,
+      "name": "بلدة الكاوبوي",
+      "category": "فعالية موسمية",
+      "area": null,
+      "seasons": [
+        "صيف"
+      ],
+      "style": "عصرية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 2,
+      "name": "منتجع الوادي",
+      "category": "فعالية موسمية",
+      "area": null,
+      "seasons": [
+        "صيف"
+      ],
+      "style": "عصرية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 3,
+      "name": "سكاي فيليج",
+      "category": "فعالية موسمية",
+      "area": null,
+      "seasons": [
+        "صيف"
+      ],
+      "style": "عصرية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 4,
+      "name": "قرية المفتاحة",
+      "category": "ثقافة وفنون",
+      "area": "أبها",
+      "seasons": [
+        "صيف"
+      ],
+      "style": "تراثية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 5,
+      "name": "شارع الفن",
+      "category": "ثقافة وفنون",
+      "area": "أبها",
+      "seasons": [
+        "صيف"
+      ],
+      "style": "تراثية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 6,
+      "name": "قرية المسقي التراثية",
+      "category": "تراث",
+      "area": null,
+      "seasons": [],
+      "style": "تراثية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 7,
+      "name": "قلاع أبو نقطة",
+      "category": "تراث",
+      "area": "طبب",
+      "seasons": [],
+      "style": "تراثية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 8,
+      "name": "قرية رجال ألمع التراثية",
+      "category": "تراث",
+      "area": "رجال ألمع",
+      "seasons": [],
+      "style": "تراثية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 9,
+      "name": "قرية آل ينفع",
+      "category": "تراث",
+      "area": null,
+      "seasons": [],
+      "style": "تراثية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 10,
+      "name": "قلعة شمسان",
+      "category": "تراث",
+      "area": "أبها",
+      "seasons": [],
+      "style": "تراثية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 11,
+      "name": "جبل السودة",
+      "category": "طبيعة",
+      "area": "السودة",
+      "seasons": [],
+      "style": null,
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 12,
+      "name": "محمية ريدة",
+      "category": "طبيعة",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 13,
+      "name": "الحبلة",
+      "category": "طبيعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 14,
+      "name": "تلفريك أبها",
+      "category": "طبيعة",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 15,
+      "name": "منتزه عسير الوطني",
+      "category": "طبيعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 16,
+      "name": "سوق الثلاثاء الشعبي",
+      "category": "سوق",
+      "area": "أبها",
+      "seasons": [],
+      "style": "تراثية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 17,
+      "name": "كوخ العسل",
+      "category": "تجربة",
+      "area": "رجال ألمع",
+      "seasons": [],
+      "style": "تراثية",
+      "source": "visitsaudi-2026",
+      "needsCheck": false
+    },
+    {
+      "id": 18,
+      "name": "متحف القط العسيري (متحف فاطمة)",
+      "category": "متحف",
+      "area": null,
+      "seasons": [],
+      "style": "تراثية",
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 19,
+      "name": "متحف الراقدي",
+      "category": "متحف",
+      "area": null,
+      "seasons": [],
+      "style": "تراثية",
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 20,
+      "name": "متحف قصر مالك",
+      "category": "متحف",
+      "area": null,
+      "seasons": [],
+      "style": "تراثية",
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 21,
+      "name": "متحف تمنية التراثي",
+      "category": "متحف",
+      "area": null,
+      "seasons": [],
+      "style": "تراثية",
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 22,
+      "name": "ممشى الضباب",
+      "category": "طبيعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 23,
+      "name": "ممر السعادة",
+      "category": "طبيعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 24,
+      "name": "مطل السحاب",
+      "category": "طبيعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 25,
+      "name": "مطل حبو",
+      "category": "طبيعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 26,
+      "name": "جبل منعاء",
+      "category": "طبيعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 27,
+      "name": "متنزه الأمير سلطان",
+      "category": "طبيعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 28,
+      "name": "مزرعة الفراولة",
+      "category": "مزرعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 29,
+      "name": "مزرعة السحاب",
+      "category": "مزرعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 30,
+      "name": "مزرعة أعناب السياحية",
+      "category": "مزرعة",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 31,
+      "name": "باب التراث",
+      "category": "مطعم شعبي",
+      "area": null,
+      "seasons": [],
+      "style": "تراثية",
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 32,
+      "name": "العريش",
+      "category": "مطعم شعبي",
+      "area": null,
+      "seasons": [],
+      "style": "تراثية",
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 33,
+      "name": "المجلس الخليجي",
+      "category": "مطعم شعبي",
+      "area": null,
+      "seasons": [],
+      "style": "تراثية",
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 34,
+      "name": "مندي جزيرة رجال ألمع",
+      "category": "مطعم شعبي",
+      "area": null,
+      "seasons": [],
+      "style": "تراثية",
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 35,
+      "name": "دكة شاي",
+      "category": "مقهى",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 36,
+      "name": "وزاب كافيه",
+      "category": "مقهى",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 37,
+      "name": "سمارى",
+      "category": "مقهى",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 38,
+      "name": "سوق الخميس",
+      "category": "سوق",
+      "area": "خميس مشيط",
+      "seasons": [],
+      "style": "تراثية",
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 39,
+      "name": "سوق محايل الشعبي",
+      "category": "سوق",
+      "area": "محايل",
+      "seasons": [],
+      "style": "تراثية",
+      "source": "guide-2023",
+      "needsCheck": true
+    },
+    {
+      "id": 40,
+      "name": "أرياف البن",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 41,
+      "name": "Jadelah Coffee",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 42,
+      "name": "Jadeel Coffee",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 43,
+      "name": "بي يو Be You Coffee Roasters",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 44,
+      "name": "RATIO Speciality Coffee",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 45,
+      "name": "موك MOQ",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 46,
+      "name": "ظليل",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 47,
+      "name": "Green Cafe",
+      "category": "مقهى",
+      "area": "السودة",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 48,
+      "name": "رشفة",
+      "category": "مقهى",
+      "area": "السودة",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 49,
+      "name": "ساخن وبارد",
+      "category": "مقهى",
+      "area": "رجال ألمع",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 50,
+      "name": "الرشفة الأولى",
+      "category": "مقهى",
+      "area": "رجال ألمع",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 51,
+      "name": "الدكة الريفية",
+      "category": "مقهى",
+      "area": "رجال ألمع",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 52,
+      "name": "بلو",
+      "category": "مقهى",
+      "area": "رجال ألمع",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 53,
+      "name": "LMIT",
+      "category": "مقهى",
+      "area": "النماص",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 54,
+      "name": "رفاه",
+      "category": "مقهى",
+      "area": "النماص",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 55,
+      "name": "روايا كافي",
+      "category": "مقهى",
+      "area": "النماص",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 56,
+      "name": "تكية رواق",
+      "category": "مقهى",
+      "area": "النماص",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 57,
+      "name": "فورتين",
+      "category": "مقهى",
+      "area": "النماص",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 58,
+      "name": "بكر Bkr",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 59,
+      "name": "دي إم DM Cafe",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 60,
+      "name": "نير",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 61,
+      "name": "عقيق",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 62,
+      "name": "كوما KOMA",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 63,
+      "name": "ميست",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 64,
+      "name": "Out of Line",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 65,
+      "name": "Ambra",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 66,
+      "name": "شري Shari",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 67,
+      "name": "Nine Cafe",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 68,
+      "name": "Oia",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 69,
+      "name": "Arma Cafe",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 70,
+      "name": "ايسز Ess's",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 71,
+      "name": "Perhaps",
+      "category": "مقهى",
+      "area": "أبها",
+      "seasons": [],
+      "style": null,
+      "source": "google-maps",
+      "needsCheck": false
+    },
+    {
+      "id": 72,
+      "name": "مثل",
+      "category": "مقهى",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "user",
+      "needsCheck": true
+    },
+    {
+      "id": 73,
+      "name": "Bunker",
+      "category": "مقهى",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "user",
+      "needsCheck": true
+    },
+    {
+      "id": 74,
+      "name": "Aroma",
+      "category": "مقهى",
+      "area": null,
+      "seasons": [],
+      "style": null,
+      "source": "user",
+      "needsCheck": true
+    }
+  ]
+}

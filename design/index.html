@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>زهاب — المرحلة 1: الهوية والتصميم</title>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--juniper:#1F4D3F;--red:#B93A28;--saffron:#E8A317;--sky:#2B5C8A;--gypsum:#F7F3EA;--mist:#DCE5E3;--ink:#1E2422;--muted:#56625E;--white:#fff;
+--h:'Alexandria',system-ui,sans-serif;--b:'IBM Plex Sans Arabic',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--b);background:var(--gypsum);color:var(--ink);line-height:1.65}
+h1,h2,h3,h4{font-family:var(--h);line-height:1.4}
+button,a{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 16px}
+section.block{margin-block:48px}
+section.block>h2{font-size:1.5rem;margin-bottom:4px}
+.lead{color:var(--muted);margin-bottom:20px}
+.band{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='14'%3E%3Cpath d='M0 12L7 3l7 9z' fill='%23B93A28'/%3E%3Cpath d='M14 12l7-9 7 9z' fill='%23E8A317'/%3E%3Cpath d='M28 12l7-9 7 9z' fill='%231F4D3F'/%3E%3Cpath d='M42 12l7-9 7 9z' fill='%232B5C8A'/%3E%3Cpath d='M0 13.5h56' stroke='%231E2422'/%3E%3C/svg%3E") repeat-x}
+.grid3{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.panel{background:#fff;border:1px solid var(--mist);border-radius:16px;padding:20px}
+.big{display:flex;justify-content:center;align-items:center;gap:14px;padding:24px 0;color:var(--juniper)}
+.big svg{width:96px;height:96px}
+.big b{font-family:var(--h);font-size:2.6rem;font-weight:800}
+.sizes{display:flex;gap:10px;align-items:center;margin-block:12px;flex-wrap:wrap}
+.chipbox{display:grid;place-items:center;width:56px;height:56px;border-radius:12px;color:var(--ink);border:1px solid var(--mist)}
+.chipbox.dark{background:var(--juniper);color:#fff;border-color:var(--juniper)}
+.chipbox.red{background:var(--red);color:#fff;border-color:var(--red)}
+.sw{border-radius:14px;overflow:hidden;border:1px solid var(--mist);background:#fff}
+.sw i{display:block;height:72px}.sw div{padding:8px 12px;font-size:.85rem}
+.swatches{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.icons{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}
+.icons div{background:#fff;border:1px solid var(--mist);border-radius:12px;padding:12px 4px;text-align:center;font-size:.8rem}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+.ic.s{width:16px;height:16px}
+.notes li{margin-inline-start:20px;margin-bottom:8px}
+/* mockups */
+.tools{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.seg{display:inline-flex;background:var(--mist);border-radius:999px;padding:3px}
+.seg button{padding:8px 16px;border-radius:999px;font-size:.9rem;min-height:40px}
+.seg button[aria-pressed=true]{background:#fff;font-weight:600}
+.frame{container:app/inline-size;margin-inline:auto;width:100%;max-width:390px;height:760px;border:8px solid var(--ink);border-radius:40px;overflow:hidden;background:var(--gypsum);position:relative;display:flex;flex-direction:column}
+.frame.desk{max-width:100%;border-width:2px;border-radius:14px}
+.top{display:flex;align-items:center;gap:8px;padding:14px 16px 10px;color:var(--juniper);background:var(--gypsum)}
+.top svg.logo{width:30px;height:30px}.top b{font-family:var(--h);font-size:1.25rem}
+.top .links{display:none;margin-inline-start:auto;gap:24px;font-size:.95rem;color:var(--ink)}
+.body{flex:1;overflow-y:auto;padding:16px}
+.nav{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-top:1px solid var(--mist);padding:6px}
+.nav span{display:flex;flex-direction:column;align-items:center;font-size:.75rem;color:var(--muted);padding:4px}
+.nav span.on{color:var(--juniper);font-weight:600}
+.hero{background:var(--juniper);color:#fff;border-radius:20px;padding:22px 18px;position:relative;overflow:hidden}
+.hero h3{font-size:1.6rem;font-weight:800}.hero p{opacity:.9;font-size:.92rem;margin-bottom:14px}
+.hero>svg{position:absolute;inset-inline-end:-20px;bottom:-24px;width:150px;height:150px;opacity:.14}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 22px;border-radius:14px;background:var(--red);color:#fff;font-weight:600;text-decoration:none}
+.btn.alt{background:#fff;color:var(--juniper);border:1.5px solid var(--juniper)}
+.btn.full{width:100%}.btn:disabled{opacity:.45;cursor:default}
+.seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-block:16px}
+.seasons button{background:#fff;border:1.5px solid var(--mist);border-radius:14px;padding:10px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;font-weight:600;font-size:.85rem}
+.seasons button small{font-weight:400;color:var(--muted);font-size:.7rem}
+.seasons button[aria-pressed=true]{border-color:var(--c);box-shadow:inset 0 -4px 0 var(--c);background:var(--t)}
+h4{margin:20px 0 8px;font-size:1rem}
+.cards{display:grid;gap:10px}
+.card{display:flex;gap:12px;background:#fff;border:1px solid var(--mist);border-radius:16px;padding:10px;align-items:center}
+.ph{display:grid;place-items:center;align-content:center;background:repeating-linear-gradient(135deg,var(--mist) 0 8px,#e9efed 8px 16px);border-radius:12px;color:var(--juniper);font-size:.62rem;width:72px;height:72px;flex:none}
+.card>div:nth-child(2){flex:1;min-width:0}
+.card strong{display:block;font-size:.95rem}
+.meta{font-size:.78rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.7rem;border-radius:6px;padding:0 7px;background:var(--mist);margin-inline-end:4px}
+.tag.warn{background:#FCEBC4;color:#6B4700}.tag.demo{background:none;border:1px dashed var(--muted);color:var(--muted)}
+.empty{text-align:center;border:1.5px dashed #A9BAB5;border-radius:18px;padding:28px 18px;background:#fff}
+.empty .ic{width:44px;height:44px;color:var(--juniper)}.empty h4{margin:8px 0 4px}.empty p{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+.sk{background:linear-gradient(90deg,#e6ecea 25%,#f3f6f5 50%,#e6ecea 75%);background-size:200% 100%;animation:sk 1.4s infinite linear;border-radius:14px;margin-bottom:10px}
+@keyframes sk{to{background-position:-200% 0}}
+@media(prefers-reduced-motion:reduce){.sk{animation:none}}
+.opts{display:grid;gap:10px;margin-block:16px}
+.opts button{text-align:start;background:#fff;border:1.5px solid var(--mist);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:center;font-weight:600;min-height:56px}
+.opts button[aria-pressed=true]{border-color:var(--juniper);background:#EAF2EF;box-shadow:inset 0 0 0 1px var(--juniper)}
+.prog{display:flex;gap:6px;margin-bottom:14px}.prog i{flex:1;height:6px;border-radius:9px;background:var(--mist)}.prog i.on{background:var(--juniper)}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.days{display:flex;gap:8px;overflow-x:auto;margin-block:10px 12px}
+.days button{background:#fff;border:1.5px solid var(--mist);border-radius:999px;padding:8px 16px;white-space:nowrap;min-height:44px}
+.days button[aria-pressed=true]{background:var(--juniper);border-color:var(--juniper);color:#fff}
+.slot h4{display:flex;align-items:center;gap:6px;margin:14px 0 6px;color:var(--juniper)}
+.icbtn{min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--mist);display:grid;place-items:center;font-size:.62rem}
+.total{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:#fff;border-radius:16px;padding:14px 16px;margin-top:16px}
+.cover{height:200px;width:100%;font-size:.8rem;border-radius:20px}
+.tip{background:#FDF4DC;border:1px solid #EFD48B;border-radius:16px;padding:14px;margin-block:14px}
+.sheet{position:absolute;inset:0;background:#1e242288;display:flex;align-items:flex-end;justify-content:center;z-index:2}
+.sheet>div{background:var(--gypsum);width:100%;max-width:520px;max-height:75%;overflow:auto;border-radius:24px 24px 0 0;padding:16px}
+.narrow{max-width:560px;margin-inline:auto}
+@container app (min-width:700px){
+ .top{padding-inline:32px}.top .links{display:flex}.nav{display:none}.body{padding:24px 32px}
+ .cards.multi{grid-template-columns:repeat(2,1fr)}.hero{padding:40px}.hero h3{font-size:2.3rem}.hero>svg{width:260px;height:260px}
+ .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cover{height:300px}
+}
+@container app (min-width:980px){.cards.multi{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs">
+<!-- logo A: الزهاب -->
+<symbol id="logoA" viewBox="0 0 64 64"><path fill="currentColor" fill-rule="evenodd" d="M24 4h16l-4 11h-8zM22 18h20c11 6 18 16 18 26 0 10-8 16-18 16H22C12 60 4 54 4 44c0-10 7-20 18-26zM12 44l7-11 7 11zm13 0l7-11 7 11zm13 0l7-11 7 11z"/></symbol>
+<!-- logo B: قمم فوق الضباب -->
+<symbol id="logoB" viewBox="0 0 64 64"><path fill="currentColor" d="M24 8l13 21H11zM44 20l6.5 10H39.600L37 26z"/><rect fill="currentColor" x="4" y="34" width="56" height="8" rx="4"/><rect fill="currentColor" x="12" y="46" width="40" height="8" rx="4"/></symbol>
+<!-- logo C: الفصول الأربعة -->
+<symbol id="logoC" viewBox="0 0 64 64"><path fill="currentColor" d="M11 4h42L32 25zM60 11v42L39 32zM53 60H11l21-21zM4 53V11l21 21z"/></symbol>
+</defs></svg>
+
+<div class="wrap">
+<header style="display:flex;gap:14px;align-items:center;color:var(--juniper)">
+ <svg width="56" height="56"><use href="#logoA"/></svg>
+ <div><h1>زهاب · Zahab</h1><div style="color:var(--muted)">عسير طوال السنة — المرحلة 1: الهوية والتصميم</div></div>
+</header>
+<div class="band" style="margin-top:18px"></div>
+
+<section class="block"><h2>قبل ما تقرر: وش قالت البيانات</h2>
+<div class="panel"><ul class="notes">
+<li><b>74 مكاناً، منها 49 مؤكدة و25 «يحتاج تأكيد».</b></li>
+<li><b>الخريف والشتاء والربيع ما فيها أي مكان موسمي.</b> الصيف وحده فيه 5، و44 موسمها غير محدد. هذا يصطدم بشعار «عسير طوال السنة»، والحل بيانات: تحديد مواسم الأماكن من مصدر موثوق.</li>
+<li><b>ما فيه مطعم مؤكد</b> (كل المطاعم تحتاج تأكيد)، و32 من الـ49 مقاهي.</li>
+<li><b>الأماكن «العصرية» المصنفة 3 فقط</b>، وكلها فعاليات صيف 2026 اللي انتهت. لذلك من يختار «عصرية» لخمسة أيام تبقى عنده خانات صباح وظهر فاضية.</li>
+</ul></div></section>
+
+<section class="block"><h2>1. ثلاثة اتجاهات للشعار</h2><p class="lead">كلها بلون واحد، ومعروضة بمقاس 48 و32 و16 بكسل. الكلمة المكتوبة بخط Alexandria (مبدئياً، غير مرسومة خصيصاً).</p>
+<div class="grid3" id="logos"></div></section>
+
+<section class="block"><h2>2. الألوان</h2><p class="lead">من ألوان القط العسيري على الجص، وخضرة العرعر، وبياض الضباب.</p><div class="swatches" id="sw"></div></section>
+
+<section class="block"><h2>3. الخطوط</h2><div class="grid3">
+<div class="panel"><h3 style="font-size:2rem;font-weight:800">عسير طوال السنة</h3><p class="meta">Alexandria 700/800 — العناوين</p></div>
+<div class="panel"><p style="font-size:1.05rem">زهاب يرتّب لك أيامك في عسير: صباح وظهر ومساء، حسب الموسم وذوقك. ٠١٢٣ 0123</p><p class="meta">IBM Plex Sans Arabic 400/500/600 — النص</p></div></div></section>
+
+<section class="block"><h2>4. الأيقونات والزخرفة</h2><p class="lead">خطية بسماكة 1.75، مرسومة على شبكة 24. الزخرفة: شريط مثلثات من «القط»، يظهر مرة واحدة في الصفحة كحد أعلى.</p><div class="icons" id="icons"></div><div class="band" style="margin-top:16px"></div></section>
+
+<section class="block"><h2>5. نماذج الصفحات</h2><p class="lead">كل نموذج يشتغل: بدّل المقاس والحالة، واضغط داخل الإطار. الأسماء من ملفك، والأوصاف والأسعار والنصائح «للعرض».</p></section>
+<div id="pages"></div>
+
+<section class="block"><h2>المطلوب منك</h2><div class="panel"><ul class="notes">
+<li>أي شعار: أ أو ب أو ج؟ (ترشيحي <b>أ</b>: يقول «الزهاب» مباشرة، وتمييزه عن مواقع السياحة الجبلية أسهل.)</li>
+<li>الخطة في أي موسم: تاخذ أماكن الموسم، ثم «موسمه غير محدد» بعلامتها. موافق؟</li>
+<li>فعاليات صيف 2026: تظهر في الرئيسية كمنتهية ولا تدخل الخطة. موافق؟</li>
+<li>الميزانية: ما عندنا أسعار، فهي في النماذج تغيّر التكلفة التجريبية فقط ولا تصفّي الأماكن.</li>
+<li>الأيام: من 1 إلى 5، لأن الأماكن غير المقاهي قليلة.</li>
+</ul></div></section>
+</div>
+
+<script>
+const DATA=[{"id": 1, "name": "بلدة الكاوبوي", "category": "فعالية موسمية", "area": null, "seasons": ["صيف"], "style": "عصرية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 2, "name": "منتجع الوادي", "category": "فعالية موسمية", "area": null, "seasons": ["صيف"], "style": "عصرية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 3, "name": "سكاي فيليج", "category": "فعالية موسمية", "area": null, "seasons": ["صيف"], "style": "عصرية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 4, "name": "قرية المفتاحة", "category": "ثقافة وفنون", "area": "أبها", "seasons": ["صيف"], "style": "تراثية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 5, "name": "شارع الفن", "category": "ثقافة وفنون", "area": "أبها", "seasons": ["صيف"], "style": "تراثية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 6, "name": "قرية المسقي التراثية", "category": "تراث", "area": null, "seasons": [], "style": "تراثية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 7, "name": "قلاع أبو نقطة", "category": "تراث", "area": "طبب", "seasons": [], "style": "تراثية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 8, "name": "قرية رجال ألمع التراثية", "category": "تراث", "area": "رجال ألمع", "seasons": [], "style": "تراثية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 9, "name": "قرية آل ينفع", "category": "تراث", "area": null, "seasons": [], "style": "تراثية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 10, "name": "قلعة شمسان", "category": "تراث", "area": "أبها", "seasons": [], "style": "تراثية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 11, "name": "جبل السودة", "category": "طبيعة", "area": "السودة", "seasons": [], "style": null, "source": "visitsaudi-2026", "needsCheck": false}, {"id": 12, "name": "محمية ريدة", "category": "طبيعة", "area": "أبها", "seasons": [], "style": null, "source": "visitsaudi-2026", "needsCheck": false}, {"id": 13, "name": "الحبلة", "category": "طبيعة", "area": null, "seasons": [], "style": null, "source": "visitsaudi-2026", "needsCheck": false}, {"id": 14, "name": "تلفريك أبها", "category": "طبيعة", "area": "أبها", "seasons": [], "style": null, "source": "visitsaudi-2026", "needsCheck": false}, {"id": 15, "name": "منتزه عسير الوطني", "category": "طبيعة", "area": null, "seasons": [], "style": null, "source": "visitsaudi-2026", "needsCheck": false}, {"id": 16, "name": "سوق الثلاثاء الشعبي", "category": "سوق", "area": "أبها", "seasons": [], "style": "تراثية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 17, "name": "كوخ العسل", "category": "تجربة", "area": "رجال ألمع", "seasons": [], "style": "تراثية", "source": "visitsaudi-2026", "needsCheck": false}, {"id": 18, "name": "متحف القط العسيري (متحف فاطمة)", "category": "متحف", "area": null, "seasons": [], "style": "تراثية", "source": "guide-2023", "needsCheck": true}, {"id": 19, "name": "متحف الراقدي", "category": "متحف", "area": null, "seasons": [], "style": "تراثية", "source": "guide-2023", "needsCheck": true}, {"id": 20, "name": "متحف قصر مالك", "category": "متحف", "area": null, "seasons": [], "style": "تراثية", "source": "guide-2023", "needsCheck": true}, {"id": 21, "name": "متحف تمنية التراثي", "category": "متحف", "area": null, "seasons": [], "style": "تراثية", "source": "guide-2023", "needsCheck": true}, {"id": 22, "name": "ممشى الضباب", "category": "طبيعة", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 23, "name": "ممر السعادة", "category": "طبيعة", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 24, "name": "مطل السحاب", "category": "طبيعة", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 25, "name": "مطل حبو", "category": "طبيعة", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 26, "name": "جبل منعاء", "category": "طبيعة", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 27, "name": "متنزه الأمير سلطان", "category": "طبيعة", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 28, "name": "مزرعة الفراولة", "category": "مزرعة", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 29, "name": "مزرعة السحاب", "category": "مزرعة", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 30, "name": "مزرعة أعناب السياحية", "category": "مزرعة", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 31, "name": "باب التراث", "category": "مطعم شعبي", "area": null, "seasons": [], "style": "تراثية", "source": "guide-2023", "needsCheck": true}, {"id": 32, "name": "العريش", "category": "مطعم شعبي", "area": null, "seasons": [], "style": "تراثية", "source": "guide-2023", "needsCheck": true}, {"id": 33, "name": "المجلس الخليجي", "category": "مطعم شعبي", "area": null, "seasons": [], "style": "تراثية", "source": "guide-2023", "needsCheck": true}, {"id": 34, "name": "مندي جزيرة رجال ألمع", "category": "مطعم شعبي", "area": null, "seasons": [], "style": "تراثية", "source": "guide-2023", "needsCheck": true}, {"id": 35, "name": "دكة شاي", "category": "مقهى", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 36, "name": "وزاب كافيه", "category": "مقهى", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 37, "name": "سمارى", "category": "مقهى", "area": null, "seasons": [], "style": null, "source": "guide-2023", "needsCheck": true}, {"id": 38, "name": "سوق الخميس", "category": "سوق", "area": "خميس مشيط", "seasons": [], "style": "تراثية", "source": "guide-2023", "needsCheck": true}, {"id": 39, "name": "سوق محايل الشعبي", "category": "سوق", "area": "محايل", "seasons": [], "style": "تراثية", "source": "guide-2023", "needsCheck": true}, {"id": 40, "name": "أرياف البن", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 41, "name": "Jadelah Coffee", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 42, "name": "Jadeel Coffee", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 43, "name": "بي يو Be You Coffee Roasters", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 44, "name": "RATIO Speciality Coffee", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 45, "name": "موك MOQ", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 46, "name": "ظليل", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 47, "name": "Green Cafe", "category": "مقهى", "area": "السودة", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 48, "name": "رشفة", "category": "مقهى", "area": "السودة", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 49, "name": "ساخن وبارد", "category": "مقهى", "area": "رجال ألمع", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 50, "name": "الرشفة الأولى", "category": "مقهى", "area": "رجال ألمع", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 51, "name": "الدكة الريفية", "category": "مقهى", "area": "رجال ألمع", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 52, "name": "بلو", "category": "مقهى", "area": "رجال ألمع", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 53, "name": "LMIT", "category": "مقهى", "area": "النماص", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 54, "name": "رفاه", "category": "مقهى", "area": "النماص", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 55, "name": "روايا كافي", "category": "مقهى", "area": "النماص", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 56, "name": "تكية رواق", "category": "مقهى", "area": "النماص", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 57, "name": "فورتين", "category": "مقهى", "area": "النماص", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 58, "name": "بكر Bkr", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 59, "name": "دي إم DM Cafe", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 60, "name": "نير", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 61, "name": "عقيق", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 62, "name": "كوما KOMA", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 63, "name": "ميست", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 64, "name": "Out of Line", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 65, "name": "Ambra", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 66, "name": "شري Shari", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 67, "name": "Nine Cafe", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 68, "name": "Oia", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 69, "name": "Arma Cafe", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 70, "name": "ايسز Ess's", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 71, "name": "Perhaps", "category": "مقهى", "area": "أبها", "seasons": [], "style": null, "source": "google-maps", "needsCheck": false}, {"id": 72, "name": "مثل", "category": "مقهى", "area": null, "seasons": [], "style": null, "source": "user", "needsCheck": true}, {"id": 73, "name": "Bunker", "category": "مقهى", "area": null, "seasons": [], "style": null, "source": "user", "needsCheck": true}, {"id": 74, "name": "Aroma", "category": "مقهى", "area": null, "seasons": [], "style": null, "source": "user", "needsCheck": true}];
+const $=(s,e=document)=>e.querySelector(s);
+/* icons */
+const I={summer:['الصيف','<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>'],
+autumn:['الخريف','<path d="M5 19C4 9 11 4 20 4c0 10-5 16-15 15zM4 20L14 10"/>'],
+winter:['الشتاء','<path d="M7 13a4 4 0 010-8 5 5 0 019.5 1A3.5 3.5 0 0117 13zM4 17h12M8 21h12"/>'],
+spring:['الربيع','<circle cx="12" cy="9" r="2"/><path d="M12 7c-1-7-8-1-3 2-7 1-1 8 3 2 4 6 10-1 3-2 5-3-2-9-3-2zM12 13v9M12 19c-2-3-5-3-6-2"/>'],
+morning:['صباح','<path d="M4 18h16M7 18a5 5 0 0110 0M12 3v6M9 6l3-3 3 3"/>'],
+noon:['ظهر','<circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/>'],
+evening:['مساء','<path d="M20 14A8 8 0 0110 4a8 8 0 1010 10z"/>'],
+home:['الرئيسية','<path d="M4 11l8-7 8 7v9H4zM10 20v-6h4v6"/>'],
+route:['التخطيط','<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3.500 3.500 0 000-7H8a3.500 3.500 0 010-7h8"/>'],
+bag:['خطتي','<path d="M9 7V4h6v3M5 10c0-2 2-3 4-3h6c2 0 4 1 4 3l1 7c0 2-1 3-3 3H7c-2 0-3-1-3-3zM4 13h16"/>'],
+pin:['الموقع','<path d="M12 21s7-6 7-12A7 7 0 005 9c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>'],
+swap:['تبديل','<path d="M4 8h14l-4-4M20 16H6l4 4"/>'],
+plus:['إضافة','<path d="M12 5v14M5 12h14"/>'],
+heritage:['تراث','<path d="M5 21V9l2-2 2 2 3-4 3 4 2-2 2 2v12zM10 21v-5h4v5M9 12h.01M15 12h.01"/>'],
+nature:['طبيعة','<path d="M2 20L9 7l4 7 3-4 6 10z"/>'],
+cafe:['مقهى','<path d="M4 9h13v5a6 6 0 01-6 6H10a6 6 0 01-6-6zM17 10h1.5a2.500 2.500 0 010 5H17M8 2v3M12 2v3"/>'],
+market:['سوق','<path d="M5 8h14l-1 12H6zM9 8a3 4 0 016 0"/>'],
+warn:['تنبيه','<path d="M12 4l9 16H3zM12 10v4M12 17h.01"/>']};
+const ic=(n,c='')=>`<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true">${I[n][1]}</svg>`;
+$('#icons').innerHTML=Object.keys(I).map(k=>`<div>${ic(k)}<br>${I[k][0]}</div>`).join('');
+/* logos + colors */
+$('#logos').innerHTML=[['A','أ · الزهاب','صرة المسافر المربوطة، محزّمة بمثلثات القط العسيري. المعنى واضح من أول نظرة: خذ زهابك. في 16 بكسل تبقى الصرة مقروءة وتندمج المثلثات.'],
+['B','ب · فوق الضباب','قمتا السودة وتحتهما طبقتا ضباب. أهدأ الثلاثة، لكنه أقرب لشعارات السياحة الجبلية المعتادة.'],
+['C','ج · الفصول الأربعة','أربعة مثلثات من القط تلتقي في الوسط، كل واحد موسم. يحمل فكرة «طوال السنة»، وأبعدها عن معنى الزهاب. أوضحها في 16 بكسل، لكنه قد يُقرأ كعلامة إغلاق.']]
+.map(([k,n,d])=>{const u=s=>`<svg width="${s}" height="${s}"><use href="#logo${k}"/></svg>`;return `<div class="panel"><div class="big">${u(96).replace('width="96" height="96"','')}<b>زهاب</b></div><h3>${n}</h3><p class="meta">${d}</p><div class="sizes"><span class="chipbox">${u(48)}</span><span class="chipbox dark">${u(32)}</span><span class="chipbox red">${u(32)}</span><span class="chipbox">${u(16)}</span></div></div>`}).join('');
+$('#sw').innerHTML=[['عرعر','#1F4D3F','الأساسي'],['أحمر القط','#B93A28','الأزرار'],['زعفران','#E8A317','الصيف والتنبيه (خلفية فقط)'],['نيلي','#2B5C8A','الشتاء'],['ربيع','#4E8A4A','الربيع'],['جص','#F7F3EA','الخلفية'],['ضباب','#DCE5E3','الحدود'],['فحم','#1E2422','النص'],['رمادي','#56625E','نص ثانوي']]
+.map(([n,h,u])=>`<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><br><span dir="ltr">${h}</span><br><span class="meta">${u}</span></div></div>`).join('');
+/* data helpers */
+const OK=DATA.filter(p=>!p.needsCheck), CHECK=DATA.filter(p=>p.needsCheck);
+const S={صيف:['summer','#E8A317','#FDF3DB'],خريف:['autumn','#B93A28','#FBEAE7'],شتاء:['winter','#2B5C8A','#E8F0F7'],ربيع:['spring','#4E8A4A','#EBF4EA']};
+const catIc=c=>({'تراث':'heritage','طبيعة':'nature','مقهى':'cafe','سوق':'market','تجربة':'bag','متحف':'heritage','مطعم شعبي':'cafe','مزرعة':'spring','ثقافة وفنون':'heritage','فعالية موسمية':'summer'})[c]||'pin';
+const past=p=>p.category==='فعالية موسمية'&&p.source==='visitsaudi-2026';
+const ph=(p,c='')=>`<div class="ph ${c}">${ic(catIc(p.category))}صورة مؤقتة</div>`;
+const tags=p=>`${p.needsCheck?'<span class="tag warn">يحتاج تأكيد</span>':''}${past(p)?'<span class="tag warn">صيف 2026 · انتهت</span>':p.seasons.length?`<span class="tag">${p.seasons.join('، ')}</span>`:'<span class="tag">موسمه غير محدد</span>'}`;
+const card=(p,extra='')=>`<div class="card">${ph(p)}<div><strong>${p.name}</strong><div class="meta">${p.category}${p.area?' · '+p.area:''}</div>${tags(p)}</div>${extra}</div>`;
+const empty=(i,t,d,b='')=>`<div class="empty">${ic(i)}<h4>${t}</h4><p>${d}</p>${b}</div>`;
+const skel=()=>`<div role="status" aria-label="جارٍ التحميل"><div class="sk" style="height:150px"></div><div class="sk" style="height:56px"></div>${'<div class="sk" style="height:94px"></div>'.repeat(4)}</div>`;
+const error=()=>`<div role="alert">${empty('warn','تعذّر تحميل الأماكن','تأكد من اتصالك وحاول مرة ثانية. خطتك المحفوظة ما تأثرت.','<button class="btn" data-a="retry">إعادة المحاولة</button>')}</div>`;
+/* planner */
+const F={season:'شتاء',style:'مختلطة',days:2,budget:'متوسطة'};
+const PRICE={'اقتصادية':{مقهى:20,d:0},'متوسطة':{مقهى:35,d:20},'مريحة':{مقهى:60,d:50}};
+const price=p=>p?(p.category==='مقهى'?PRICE[F.budget].مقهى:PRICE[F.budget].d):0;
+const fits=p=>!past(p)&&(!p.seasons.length||p.seasons.includes(F.season))&&(F.style==='مختلطة'||!p.style||p.style===F.style);
+const SLOT=[['morning','صباح',['تراث','طبيعة']],['noon','ظهر',['سوق','تجربة','ثقافة وفنون','تراث','طبيعة']],['evening','مساء',['مقهى']]];
+function build(){const used=new Set(),out=[];for(let d=0;d<F.days;d++){let area=null;out.push(SLOT.map(([,,cats])=>{
+ const pool=OK.filter(p=>fits(p)&&cats.includes(p.category)&&!used.has(p.id));
+ pool.sort((a,b)=>(b.seasons.length-a.seasons.length)||((b.area===area&&!!area)-(a.area===area&&!!area))||(cats.indexOf(a.category)-cats.indexOf(b.category)));
+ const p=pool[0];if(p){used.add(p.id);area=area||p.area}return p||null}))}return out}
+let plan=build(),day=0,step=0,season='صيف',sheet=null,added=false;
+/* screens */
+const screens={
+home:{title:'الرئيسية',tab:0,states:{normal:'عادي',empty:'موسم فاضي',load:'تحميل',err:'خطأ'},render(st){
+ const se=st==='empty'?'شتاء':season, mine=OK.filter(p=>p.seasons.includes(se)), un=OK.filter(p=>!p.seasons.length);
+ return `<div class="hero"><svg><use href="#logoA"/></svg><h3>عسير طوال السنة</h3><p>جهّز زهابك، ونرتّب لك أيامك حسب الموسم وذوقك.</p><button class="btn" data-a="go">${ic('route')} خطّط رحلتي</button></div>
+ <div class="seasons">${Object.entries(S).map(([n,[i,c,t]])=>`<button data-a="season" data-v="${n}" aria-pressed="${n===se}" style="--c:${c};--t:${t}">${ic(i)}${n}<small>${OK.filter(p=>p.seasons.includes(n)).length} أماكن</small></button>`).join('')}</div>
+ <h4>أماكن وفعاليات ${se==='صيف'?'الصيف':'ال'+se}</h4>${mine.length?`<div class="cards multi">${mine.map(p=>card(p)).join('')}</div>`:empty(S[se][0],`ما عندنا أماكن مؤكدة لل${se} بعد`,'ما نوزّع الأماكن على المواسم بالتخمين. تصفّح الأماكن اللي موسمها غير محدد تحت.')}
+ <h4>موسمه غير محدد (${un.length})</h4><div class="cards multi">${un.slice(0,6).map(p=>card(p)).join('')}</div><p style="margin-top:10px"><button class="btn alt full">عرض الكل (${un.length})</button></p>
+ <h4>يحتاج تأكيد (${CHECK.length})</h4><p class="meta">ما تدخل في الخطة إلى أن تتأكد.</p><div class="cards multi">${CHECK.slice(0,3).map(p=>card(p)).join('')}</div>`}},
+quiz:{title:'التخطيط',tab:1,states:{normal:'عادي',empty:'بدون نتائج',load:'تحميل',err:'خطأ'},render(st){
+ if(st==='empty')return `<div class="narrow">${empty('route','ما لقينا أماكن تكفي لهذي الاختيارات','جرّب «مختلطة» أو قلّل عدد الأيام.','<button class="btn" data-a="restart">عدّل اختياراتي</button>')}</div>`;
+ const Q=[['season','متى رحلتك؟',Object.keys(S).map(n=>[n,n,S[n][0]])],['style','وش ذوقك؟',[['تراثية','تراثية','heritage'],['عصرية','عصرية','cafe'],['مختلطة','مختلطة','swap']]],['days','كم يوم؟',[1,2,3,4,5].map(n=>[n,['يوم واحد','يومين','3 أيام','4 أيام','5 أيام'][n-1],'noon'])],['budget','ميزانيتك لليوم؟',Object.keys(PRICE).map(n=>[n,n,'bag'])]][step];
+ return `<div class="narrow"><div class="prog">${[0,1,2,3].map(i=>`<i class="${i<=step?'on':''}"></i>`).join('')}</div><div class="meta">سؤال ${step+1} من 4</div><h3>${Q[1]}</h3><div class="opts">${Q[2].map(([v,l,i])=>`<button data-a="pick" data-k="${Q[0]}" data-v="${v}" aria-pressed="${String(F[Q[0]])===String(v)}">${ic(i)}${l}</button>`).join('')}</div>
+ <div class="row"><button class="btn alt" data-a="prev" ${step?'':'disabled'}>السابق</button><button class="btn" data-a="next">${step===3?'اعرض خطتي':'التالي'}</button></div></div>`}},
+plan:{title:'خطتي',tab:2,states:{normal:'عادي',empty:'ما فيه خطة',load:'تحميل',err:'خطأ'},render(st){
+ if(st==='empty')return `<div class="narrow">${empty('bag','زهابك فاضي','جاوب على 4 أسئلة ونجهّز لك خطة لكل يوم.','<button class="btn" data-a="go">ابدأ التخطيط</button>')}</div>`;
+ day=Math.min(day,plan.length-1);const d=plan[day];
+ return `<h3>خطتي · ${F.season}</h3><p class="meta">${F.style} · ميزانية ${F.budget}</p><div class="days">${plan.map((_,i)=>`<button data-a="day" data-v="${i}" aria-pressed="${i===day}">اليوم ${i+1}</button>`).join('')}</div>
+ <div class="slots">${SLOT.map(([i,n],s)=>`<div class="slot"><h4>${ic(i)}${n}</h4>${d[s]?card(d[s],`<button class="icbtn" data-a="swap" data-v="${s}">${ic('swap')}بدّل</button>`)+`<div class="meta">تقريباً ${price(d[s])} ر.س للشخص <span class="tag demo">للعرض</span></div>`:empty('warn','ما فيه مكان مناسب','اختر واحداً بنفسك.',`<button class="btn alt" data-a="swap" data-v="${s}">اختر مكاناً</button>`)}</div>`).join('')}</div>
+ <div class="total"><span>تكلفة اليوم التقديرية <span class="tag demo" style="color:#fff">للعرض</span></span><b>${d.reduce((a,p)=>a+price(p),0)} ر.س</b></div>`}},
+place:{title:'تفاصيل المكان',tab:-1,states:{normal:'عادي',empty:'غير موجود',load:'تحميل',err:'خطأ'},render(st){
+ if(st==='empty')return `<div class="narrow">${empty('pin','ما لقينا هذا المكان','يمكن الرابط قديم.','<button class="btn">ارجع للرئيسية</button>')}</div>`;
+ const p=DATA.find(x=>x.id===8), url='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+(p.area||'')+' عسير');
+ return `<div class="narrow">${ph(p,'cover')}<h3 style="margin-top:14px">${p.name}</h3><p class="meta">${p.category} · ${p.area} · ${p.style}</p>${tags(p)}
+ <h4>عن المكان <span class="tag demo">للعرض</span></h4><p>قرية تراثية ببيوت حجرية ونقوش ملوّنة. خصص لها وقتاً للمشي بهدوء بين ممراتها.</p>
+ <div class="tip"><b>نصيحة من أهل الديرة</b> <span class="tag demo">للعرض</span><p>البس حذاء مريح، وخلّ معك ماء.</p></div>
+ <div class="opts"><button class="btn full" data-a="add" style="justify-content:center">${ic(added?'bag':'plus')}${added?'في خطتك ✓':'أضف لخطتي'}</button><a class="btn alt full" href="${url}" target="_blank" rel="noopener">${ic('pin')} افتح في خرائط قوقل</a></div></div>`}}};
+const state={};
+$('#pages').innerHTML=Object.entries(screens).map(([k,s],i)=>`<section class="block" data-s="${k}"><h2>5.${i+1} ${s.title}</h2><div class="tools"><div class="seg" role="group" aria-label="المقاس"><button data-a="view" data-v="m" aria-pressed="true">جوال</button><button data-a="view" data-v="d" aria-pressed="false">ديسكتوب</button></div><div class="seg" role="group" aria-label="الحالة">${Object.entries(s.states).map(([v,l],j)=>`<button data-a="state" data-v="${v}" aria-pressed="${!j}">${l}</button>`).join('')}</div></div>
+<div class="frame"><div class="top"><svg class="logo"><use href="#logoA"/></svg><b>زهاب</b><div class="links"><span>الرئيسية</span><span>التخطيط</span><span>خطتي</span></div></div><div class="body"></div><div class="nav">${[['home','الرئيسية'],['route','خطّط'],['bag','خطتي']].map(([i,l],j)=>`<span class="${j===s.tab?'on':''}">${ic(i)}${l}</span>`).join('')}</div></div></section>`).join('');
+function draw(k,top){const sec=$(`[data-s=${k}]`),b=$('.body',sec),st=state[k]||'normal',y=b.scrollTop;
+ b.innerHTML=st==='load'?skel():st==='err'?error():screens[k].render(st);b.scrollTop=top?0:y;
+ $('.sheet',sec)?.remove();
+ if(k==='plan'&&sheet!==null&&st==='normal'){const used=new Set(plan.flat().filter(Boolean).map(p=>p.id));
+  const alts=OK.filter(p=>fits(p)&&SLOT[sheet][2].includes(p.category)&&!used.has(p.id));
+  $('.frame',sec).insertAdjacentHTML('beforeend',`<div class="sheet"><div role="dialog" aria-label="تبديل المكان"><div class="row"><h3>اختر البديل</h3><button class="btn alt" data-a="close" style="flex:0">إغلاق</button></div><div class="cards" style="margin-top:12px">${alts.map(p=>card(p,`<button class="icbtn" data-a="use" data-v="${p.id}">${ic('plus')}اختر</button>`)).join('')||empty('swap','ما فيه بديل','كل الأماكن المناسبة في خطتك.')}</div></div></div>`)}}
+const press=(sec,a,v)=>sec.querySelectorAll(`[data-a=${a}]`).forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===v));
+const jump=k=>{state[k]='normal';press($(`[data-s=${k}]`),'state','normal');draw(k,true);$(`[data-s=${k}]`).scrollIntoView({behavior:'smooth'})};
+$('#pages').addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(!t)return;const sec=t.closest('[data-s]'),k=sec.dataset.s,{a,v}=t.dataset;
+ if(a==='view'){press(sec,a,v);$('.frame',sec).classList.toggle('desk',v==='d');return}
+ if(a==='state'){press(sec,a,v);state[k]=v;sheet=null;return draw(k,true)}
+ if(a==='go'){step=0;draw('quiz');return jump('quiz')}
+ if(a==='retry'){state[k]='normal';press(sec,'state','normal')}
+ if(a==='season')season=v,state[k]='normal',press(sec,'state','normal');
+ if(a==='pick')F[t.dataset.k]=t.dataset.k==='days'?+v:v;
+ if(a==='prev')step--;
+ if(a==='next'){if(step<3)step++;else{plan=build();day=0;step=0;draw('quiz');return jump('plan')}}
+ if(a==='restart'){step=0;state[k]='normal';press(sec,'state','normal')}
+ if(a==='day')day=+v;
+ if(a==='swap')sheet=+v;
+ if(a==='close')sheet=null;
+ if(a==='use')plan[day][sheet]=OK.find(p=>p.id===+v),sheet=null;
+ if(a==='add')added=!added;
+ draw(k)});
+Object.keys(screens).forEach(k=>draw(k));
+</script>
+</body>
+</html>
